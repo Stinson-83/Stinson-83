@@ -15,8 +15,8 @@
 
 - **LLM agents** — single-loop agent architectures, tool use, memory, and cost-aware production design
 - **Agent safety & evaluation** — RL environments that grade whether coding agents leak sensitive data
-- **Multimodal learning** — video-language models for Indian Sign Language translation
-- **Applied ML & quant** — profitability modelling, low-latency trading systems, materials informatics
+- **Self-supervised & multimodal learning** — JEPA-style representations for sign-language video and network traffic
+- **Applied ML** — profitability modelling, materials informatics
 
 ---
 
@@ -25,10 +25,11 @@
 | Project | What it is | Stack |
 |---|---|---|
 | 🤖 **[Donna](https://github.com/Stinson-83/Donna)** | A proactive AI chief of staff on WhatsApp + web. One Claude Agent SDK reasoning loop surrounded by deterministic services; event bus on a Postgres outbox; < $0.01 per turn target. | Python · FastAPI · Postgres · React · Claude Agent SDK |
+| 🌐 **[Net-JEPA](https://github.com/Stinson-83/Net-JEPA)** | Self-supervised JEPA flow embeddings for network-traffic classification (team FlowState, with Archisman Dhar). Live packet capture → 128-D embeddings → 8 traffic classes in ~7 ms/flow on CPU, with a leak-free capture-level evaluation and a WebGL "Signal Atlas" demo. | PyTorch · FastAPI · WebSockets · React/WebGL |
 | 🛡️ **[AgentTrace](https://github.com/Stinson-83/AgentTrace)** | Five offline Harbor RL environments testing whether coding agents finish real tickets *without* leaking sensitive data. Destination-side grading with a scanner that decodes base64, gzip, URL-encoding, multipart, hashes and more. | Python · Docker · Harbor |
 | 🤟 **[Sign-JEPA](https://github.com/Stinson-83/Sign-JEPA)** | Indian Sign Language → English translation. Frozen V-JEPA 2.1 video embeddings → custom Q-Former bridge → LoRA-tuned flan-t5. | PyTorch · Transformers · PEFT |
 | 🔎 **[ReFLECT](https://github.com/Stinson-83/IITM-25-observe.ai)** | Causal-reasoning agent that explains *why* customer conversations end in churn or escalation, grounded in transcript evidence via a Neo4j causal graph. | LangGraph · Neo4j · Pinecone · React |
-| ⚡ **[Limit Order Book](https://github.com/Stinson-83/Limit-Order-Book)** | C++ matching engine handling 1.4M+ orders/sec across market, limit, stop and stop-limit orders, with GoogleTest suites and latency analysis. | C++ · CMake · GoogleTest |
+| ⚖️ **[DraftMate](https://github.com/Stinson-83/draftmate_frontend_main_2)** | Legal-tech marketplace connecting clients with advocates: discovery, portfolio pages and consultation booking. Core contributor (59 commits) on a team product. | React 19 · Vite · FastAPI · PostgreSQL · Docker |
 | 💳 **[Amex Campus Challenge '26](https://github.com/Stinson-83/challenge26)** | Unsupervised cardmember-profitability ranking optimised for top-20% overlap, with a leaderboard-free robustness harness to avoid overfitting. | Python · pandas · scikit-learn |
 
 <details>
